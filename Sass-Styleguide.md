@@ -5,9 +5,13 @@ bad
 
 ```
 .wrapper {
-.content {
-.title {
-p {}
-}}}
+    .content {
+      .title {
+        p {
+          font-size: 12px;
+        }
+      }
+    }
+  }
 ```
 
