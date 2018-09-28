@@ -14,4 +14,12 @@ bad
     }
   }
 ```
+good
+```
+.title {
+    p {
+      font-size: 12px;
+    }
+  }
+```
 
