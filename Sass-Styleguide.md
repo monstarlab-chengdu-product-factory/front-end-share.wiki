@@ -71,3 +71,31 @@ good
   // ...
 }
 ```
+
+## 4,sass属性声明的顺序
+ 
+@include 声明在一般属性之后再引用，增加可读性。 如果@include后面还有嵌套的话，用空行隔开
+ ### bad
+ ```
+.btn-green {
+  background: green;
+ @include transition(background 0.5s ease);
+  font-weight: bold;
+.icon {
+    margin-right: 10px;
+  }
+}
+```
+ ### good
+ ```
+.btn-green {
+  background: green;
+  font-weight: bold;
+ @include transition(background 0.5s ease);
+
+.icon {
+    margin-right: 10px;
+  }
+}
+```
+ 
