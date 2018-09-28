@@ -78,24 +78,24 @@ good
  ### bad
  ```
 .btn-green {
-  background: green;
- @include transition(background 0.5s ease);
-  font-weight: bold;
-.icon {
-    margin-right: 10px;
+    background: green;
+    @include transition(background 0.5s ease);
+    font-weight: bold;
+    .icon {
+      margin-right: 10px;
+    }
   }
-}
 ```
  ### good
  ```
 .btn-green {
-  background: green;
-  font-weight: bold;
- @include transition(background 0.5s ease);
+    background: green;
+    font-weight: bold;
+    @include transition(background 0.5s ease);
 
-.icon {
-    margin-right: 10px;
+    .icon {
+      margin-right: 10px;
+    }
   }
-}
 ```
  
