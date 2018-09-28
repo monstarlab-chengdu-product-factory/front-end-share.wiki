@@ -1,8 +1,9 @@
 Sass Styleguide
 
 ## 1,嵌套不要超过三层
-bad  
-`.wrapper {
+bad 
+``` 
+.wrapper {
 .content {
 .title {
 p {}
@@ -10,4 +11,4 @@ p {}
 }
 
 }
-`
+```
