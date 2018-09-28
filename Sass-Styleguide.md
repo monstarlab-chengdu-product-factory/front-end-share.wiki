@@ -46,3 +46,29 @@ good
 - 在属性的冒号 : 后面加上一个空格，前面不加空格。
 - 规则声明的右大括号 } 独占一行。
 - 规则声明之间用空行分隔开。
+ 
+### bad
+```
+.avatar{
+    border-radius:50%;
+    border:2px solid white; }
+.no, .nope, .not_good {
+    // ...
+}
+#lol-no {
+  // ...
+}
+```
+### good
+```
+.avatar {
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+.one,
+.selector,
+.per-line {
+  // ...
+}
+```
