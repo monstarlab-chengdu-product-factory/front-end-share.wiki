@@ -1,7 +1,13 @@
 Sass Styleguide
 
 ## 1,嵌套不要超过三层
+bad
 `.wrapper {
-width: 100%
+.content {
+.title {
+p {}
+}
+}
+
 }
 `
