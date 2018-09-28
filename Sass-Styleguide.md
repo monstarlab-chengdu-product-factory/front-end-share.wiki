@@ -46,7 +46,7 @@ good
 - 规则声明的右大括号 } 独占一行。
 - 规则声明之间用空行分隔开。
  
-### bad
+ bad
 ```
 .avatar{
     border-radius:50%;
@@ -58,7 +58,7 @@ good
   // ...
 }
 ```
-### good
+ good
 ```
 .avatar {
   border-radius: 50%;
@@ -75,7 +75,7 @@ good
 ## 4,sass属性声明的顺序
  
 @include 声明在一般属性之后再引用，增加可读性。 如果@include后面还有嵌套的话，用空行隔开
- ### bad
+ bad
  ```
 .btn-green {
     background: green;
@@ -86,7 +86,7 @@ good
     }
   }
 ```
- ### good
+ good
  ```
 .btn-green {
     background: green;
